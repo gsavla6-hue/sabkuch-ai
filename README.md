@@ -19,7 +19,7 @@
 
 SabKuch AI is a paid platform. Public pages show services and country-wise prices; agents, lessons, job applying and bookings unlock after payment.
 
-- Website: launching on Firebase Hosting (free link coming here)
+- Website: https://sabkuch-ai.web.app
 - Payment: https://razorpay.me/@gauravvinodsavla
   - Payment page shows **GAURAV VINOD SAVLA** (SabKuch AI owner) — this is correct.
 
